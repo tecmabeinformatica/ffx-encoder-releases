@@ -7,9 +7,14 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.6**
+Versão atual: **3.0.7**
 
-Arquivo: `FFX.Encoder.3.0.6.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.7.Instalador.exe`
+
+## Novidades da versão 3.0.7
+
+- Sons suaves de conclusão e erro, tocados uma vez ao fim do processamento. A opção **Sons de notificação** em Configurações permite desligá-los.
+- A conversão aguarda a detecção da GPU antes de escolher o encoder. O relatório mostra qual encoder foi usado e, se houver fallback para CPU, o motivo informado pelo FFmpeg.
 
 ## Novidades da versão 3.0.6
 
@@ -110,12 +115,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.6
+## Integridade da versão 3.0.7
 
 SHA-256:
 
 ```text
-8D4034F03E1546B171DD5F0B3927063DA6AE74F221505A526F2105602730A93B
+18C6EB7ADBCB5BD314726B8DBDE38681D9C2B5ED5B49DA9C53F659C2A16F2B54
 ```
 
 ## Observação de segurança
