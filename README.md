@@ -7,9 +7,16 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.7**
+Versão atual: **3.0.8**
 
-Arquivo: `FFX.Encoder.3.0.7.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.8.Instalador.exe`
+
+## Novidades da versão 3.0.8
+
+- **Remaster com IA** opcional, com Real-ESRGAN via Vulkan. Usa a resolução, a proporção e as opções de áudio selecionadas em Remaster, com saída até 2160p.
+- **Gerar amostra** produz um trecho de até 10 segundos com as opções escolhidas no modo IA.
+- Processamento em blocos para reduzir o espaço ocupado por quadros temporários, com taxa de vídeo ajustada à resolução e ao áudio.
+- Cronômetro com tempo decorrido e total, diagnóstico de erros no Remaster e aviso discreto sobre o tempo de processamento com IA.
 
 ## Novidades da versão 3.0.7
 
@@ -115,12 +122,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.7
+## Integridade da versão 3.0.8
 
 SHA-256:
 
 ```text
-18C6EB7ADBCB5BD314726B8DBDE38681D9C2B5ED5B49DA9C53F659C2A16F2B54
+A552B3C06EEF2DB1C3F7DBD266D6D63CCAD72598DFA788C3D50248A6A0F393F4
 ```
 
 ## Observação de segurança
