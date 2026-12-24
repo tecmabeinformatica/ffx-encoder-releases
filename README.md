@@ -7,9 +7,36 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.8**
+Versão atual: **3.0.9**
 
-Arquivo: `FFX.Encoder.3.0.8.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.9.Instalador.exe`
+
+## Novidades da versão 3.0.9
+
+### Desempenho e monitor de processamento
+
+- A Conversão e o Modo Inteligente podem usar a GPU para decodificar, redimensionar e codificar vídeo. O FFX escolhe as etapas compatíveis com a placa, o driver, o arquivo e os filtros selecionados.
+- A codificação AV1 agora pode usar NVIDIA NVENC, Intel Quick Sync ou AMD AMF em placas compatíveis. Se a aceleração falhar, o app tenta manter a codificação por GPU com leitura e filtros na CPU antes de recorrer à codificação por software. O relatório registra as tentativas e os motivos.
+- O monitor na própria janela mostra decodificação, redimensionamento, tone mapping e codificação quando aplicáveis, além de FPS, velocidade relativa e tempo restante estimado do arquivo atual. A 2×, por exemplo, um minuto de vídeo leva cerca de 30 segundos.
+
+### Qualidade, bitrate e tamanho por arquivo
+
+- Em **Conversão** e **Modo Inteligente**, o controle de taxa mantém as opções de qualidade 18, 23, 26 e 28 e acrescenta **Bitrate personalizado** em kbps e **Tamanho desejado** em MB ou GB.
+- O cálculo considera a duração, as faixas de áudio selecionadas, as legendas e uma margem para o contêiner. Em uma pasta, o app calcula o bitrate de cada arquivo separadamente. Uma meta de 4,5 GB vale para cada vídeo.
+- A prévia mostra o bitrate calculado e, para um arquivo, a variação estimada de tamanho. O app avisa sobre possíveis perdas de qualidade e metas insuficientes. O tamanho final é aproximado e pode variar mais em clipes curtos ou com bitrate de áudio desconhecido. 1 GB equivale a 1000 MB.
+
+### HDR, Dolby Vision e profundidade de cor
+
+- A análise identifica HDR por PQ ou HLG e procura metadados de HDR10+ e Dolby Vision. A profundidade de cor aparece separadamente, pois um vídeo SDR também pode ter 10 bits.
+- As duas telas oferecem profundidade automática, original, 8 ou 10 bits conforme o codec. As opções de HDR aparecem quando aplicáveis. Em pastas mistas, os vídeos SDR ficam fora do tone mapping.
+- É possível manter HDR compatível ou adaptar brilho e cores para SDR BT.709. Em H.264, o modo automático converte HDR para SDR de 8 bits. **Gerar amostra** permite conferir até 10 segundos do primeiro vídeo HDR antes de processar tudo.
+- O tone mapping pode usar libplacebo via Vulkan, inclusive com decodificação pela CPU. Há alternativa por software para fontes compatíveis. Alguns perfis Dolby Vision exigem Vulkan para a conversão em SDR.
+- A opção **Dolby Vision → HDR10** requer uma base HDR10 compatível. Para preservar metadados dinâmicos, prefira copiar o vídeo sem recodificar e use um contêiner compatível.
+
+### Interface e ajuda
+
+- Campos de tamanho e bitrate com o tema escuro das configurações e rolagem para acessar as opções em telas menores.
+- Novas dicas em português, inglês e espanhol nos controles e menus de conversão, no monitor, no Modo Inteligente, no Remaster com IA, nas ferramentas de áudio, legendas, metadados, extração, verificação, operações em lote e configurações.
 
 ## Novidades da versão 3.0.8
 
@@ -122,12 +149,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.8
+## Integridade da versão 3.0.9
 
 SHA-256:
 
 ```text
-A552B3C06EEF2DB1C3F7DBD266D6D63CCAD72598DFA788C3D50248A6A0F393F4
+8FBBAB2AFA23C824A1A449947A05809BF95B1B49738C578CB9EB0B9715355F98
 ```
 
 ## Observação de segurança
