@@ -7,9 +7,36 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.9**
+Versão atual: **3.0.10**
 
-Arquivo: `FFX.Encoder.3.0.9.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.10.Instalador.exe`
+
+## Novidades da versão 3.0.10
+
+### Dividir vídeos em duas ou mais partes
+
+Abra um único vídeo ou selecione um na lista e clique na **tesoura** ao lado de **Arquivos**. O editor abre na mesma janela, sem alterar a organização dos cartões da tela inicial.
+
+- Arraste a agulha, use as setas do teclado ou clique nos botões de quadro anterior e seguinte. Amplie a linha do tempo com **+**, **−** ou a roda do mouse para ver miniaturas dos quadros.
+- Digite o tempo em `mm:ss` ou `hh:mm:ss.mmm`. **Enter** ou **Ir** leva ao quadro mais próximo sem mudar o zoom. **Esc** cancela a edição.
+- Confira lado a lado o último quadro de uma parte e o primeiro da próxima. A marca branca indica a posição escolhida, a laranja mostra o ajuste do corte rápido e as verdes indicam os cortes salvos.
+- Use **Dividir aqui** para um único corte. Para várias divisões, clique em **Marcar corte** em cada ponto. Quando houver marcas salvas, somente elas serão usadas.
+
+### Escolha o modo de corte
+
+| Modo | Como funciona |
+| --- | --- |
+| **Rápido** | Copia vídeo e áudio sem recodificar. Usa o quadro-chave interno mais próximo e mostra a diferença em quadros. |
+| **Preciso** | Corta no quadro escolhido e recodifica as partes em H.264 pela CPU e o áudio em FLAC. Pode demorar mais e gerar arquivos maiores. |
+
+O FFX verifica um trecho do arquivo antes de exportar e avisa quando uma opção estiver indisponível. Para vídeos HDR, esta versão oferece apenas o corte rápido. A verificação inicial não garante que todo o arquivo esteja livre de erros.
+
+### Áudios, legendas e arquivos de saída
+
+- Mantém várias faixas de áudio, inclusive dual áudio. Ajusta os tempos das legendas de texto internas compatíveis, salva em ASS e divide as falas que atravessam um corte.
+- Legendas em imagem, como PGS, podem perder a fala que atravessa a divisão. Legendas externas e capítulos não são incluídos automaticamente.
+- Acompanhe a etapa, a parte atual, o percentual quando disponível e o tempo decorrido. Ao concluir, clique em **Abrir pasta** para localizar os resultados.
+- A pasta **Cortes** recebe uma subpasta com o nome do vídeo e arquivos como `Serie.parte1.mkv`, `Serie.parte2.mkv` e `Serie.parte3.mkv`. Uma nova exportação cria uma pasta numerada e preserva os resultados anteriores e o original.
 
 ## Novidades da versão 3.0.9
 
@@ -149,12 +176,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.9
+## Integridade da versão 3.0.10
 
 SHA-256:
 
 ```text
-8FBBAB2AFA23C824A1A449947A05809BF95B1B49738C578CB9EB0B9715355F98
+776CBDCAE60861DAD7615A7820C5B9D96FA296F240573203A933B5510C18401A
 ```
 
 ## Observação de segurança
