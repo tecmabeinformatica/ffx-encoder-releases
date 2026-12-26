@@ -7,9 +7,14 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.10**
+Versão atual: **3.0.11**
 
-Arquivo: `FFX.Encoder.3.0.10.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.11.Instalador.exe`
+
+## Novidades da versão 3.0.11
+
+- Corrigido um erro no **Modo Inteligente** que usava travessões (`—`) em vez de hífens (`-`) para separar o nome da série, o código do episódio e o título. Exemplo de saída corrigida: `A Nossa Turma - S01E01 - A Fortuna de Zipper.mkv`.
+- A correção também vale quando o TMDb não informa o título do episódio. A pontuação original dos títulos é preservada. Arquivos já processados não são renomeados automaticamente.
 
 ## Novidades da versão 3.0.10
 
@@ -176,12 +181,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.10
+## Integridade da versão 3.0.11
 
 SHA-256:
 
 ```text
-776CBDCAE60861DAD7615A7820C5B9D96FA296F240573203A933B5510C18401A
+CA3C63171A5502325DA128C019E1D5FF1CAF774BC680ABBECE512E2E2C18BB17
 ```
 
 ## Observação de segurança
