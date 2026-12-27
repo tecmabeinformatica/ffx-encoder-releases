@@ -7,9 +7,25 @@ arquivos de vídeo e áudio com FFmpeg integrado.
 
 Baixe o instalador na página de [Releases](https://github.com/tecmabeinformatica/ffx-encoder-releases/releases/latest).
 
-Versão atual: **3.0.11**
+Versão atual: **3.0.12**
 
-Arquivo: `FFX.Encoder.3.0.11.Instalador.exe`
+Arquivo: `FFX.Encoder.3.0.12.Instalador.exe`
+
+## Novidades da versão 3.0.12
+
+### Unir vídeos
+
+- Selecione dois ou mais vídeos e clique no **ícone de corrente**, ao lado da tesoura. O botão **Unir** fica desativado sem uma seleção válida e mostra uma dica sobre como selecionar os arquivos.
+- A lista começa na ordem da tela inicial. Use **Subir** e **Descer** para ajustar a sequência, adicione vídeos pelo botão ou arraste arquivos para a tela. Confira a duração total estimada antes de exportar.
+- O painel **Compatibilidade** mostra separadamente o que será copiado ou convertido. Se as faixas forem compatíveis, o FFX une os vídeos sem recodificar. Se apenas o áudio precisar de conversão, o vídeo é copiado.
+- Quando necessário, o FFX converte o vídeo para H.264 de 8 bits pela CPU, usando a resolução e a taxa de quadros do primeiro vídeo como referência. O áudio pode ser convertido para AAC e as legendas de texto para SRT, com possível perda de estilos.
+- As faixas são alinhadas por idioma e os tempos das legendas acompanham a sequência dos vídeos. Quando os idiomas se repetem ou não estão identificados, confira a ordem das faixas. A união é bloqueada se faltarem faixas correspondentes, houver canais incompatíveis ou for necessário recodificar vídeo HDR.
+- Acompanhe o progresso e use **Abrir pasta** ao terminar. O arquivo MKV fica na pasta **Unidos**. A operação preserva os originais, requer espaço para os arquivos temporários e não inclui capas, capítulos nem anexos.
+
+### Seleção múltipla na tela inicial
+
+- Use **Ctrl + clique** para selecionar arquivos separados ou **Shift + clique** para selecionar um intervalo. As operações em lote passam a considerar os arquivos selecionados.
+- Sem seleção, as operações em lote continuam usando a pasta inteira. **Unir** exige seleção explícita e **Cortar** continua disponível para um único vídeo.
 
 ## Novidades da versão 3.0.11
 
@@ -181,12 +197,12 @@ Para usar capas e metadados, é necessária uma chave da API do TMDb. Ela pode
 ser solicitada gratuitamente após o cadastro no site oficial do TMDb. O
 aplicativo funciona sem a chave, mas alguns recursos ficam indisponíveis.
 
-## Integridade da versão 3.0.11
+## Integridade da versão 3.0.12
 
 SHA-256:
 
 ```text
-CA3C63171A5502325DA128C019E1D5FF1CAF774BC680ABBECE512E2E2C18BB17
+6B26A6B578F502C8A383C06C9A2F692EF1E1AA0CE381E4E17F0BB885B0E00BBF
 ```
 
 ## Observação de segurança
